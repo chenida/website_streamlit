@@ -110,7 +110,7 @@ dff = df[df["Tahun"].isin(tahun_sel) & df["Kategori"].isin(kat_sel)]
 # ─── Header ──────────────────────────────────────────────────────────────────
 st.markdown("""
 <h1 style='text-align:center; color:#1e3a5f; margin-bottom:4px;'>
-    🛒 Dashboard Analisis Penjualan Indonesia
+    🛒 DASHBOARD ANALISIS SISTEM CERDAS PENGELOLAAN KEUANGAN PRIBADI BERBASIS DEEP LEARNING UNTUK PENCATATAN TRANSAKSI DAN PREDIKSI PENGELUARAN BULANAN
 </h1>
 <p style='text-align:center; color:#888; margin-bottom:24px;'>
     Exploratory Data Analysis • Capstone Data Science 2026
